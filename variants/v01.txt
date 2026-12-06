@@ -1,0 +1,6 @@
+BEST AI VIDEO FORMULA — LOCK CHARACTER, SOUND & QUALITY
+TEMPLATE: [CHAR]+[ACTION]+[PROP]+[LIGHT]+[CAMERA]; 9:16, 24fps, Pixar-style 3D, soft warm light, seed 4177 fixed.
+WORKFLOW: 1) Character sheet first. 2) Reference image per scene. 3) Image-to-video. 4) Sound mix. 5) Frame-by-frame QC.
+LOCKS: Character — same sheet, seed 4177, ref image every scene. Sound — one voice per character; Milo's warm meow only. Music — soft piano -12dB, rain -18dB, meow -6dB. Quality — one style, slow push-in, smooth motion, zero flicker.
+SCENES (4s each, 12s total): S1 Milo in blue knitted scarf walks alone in drizzle, unlit paper lantern in paw, closed umbrella tucked under his arm. S2 Milo in blue scarf lifts the lantern, warm gold light, rain turns to sparkle, umbrella opens above him. S3 Milo in blue scarf shares lantern light with friends under one big umbrella, rain soft, piano warm.
+REPEAT template+locks per scene; if a frame drifts, re-seed 4177, re-attach ref image, re-render.

@@ -1,0 +1,9 @@
+BEST AI VIDEO FORMULA — FOLLOW THESE 7 STEPS, IN ORDER.
+1. CHARACTER SHEET: Milo, small orange tabby, big green eyes, blue knitted scarf. Lock it.
+2. SEED: fix seed 4177; use the same reference image in every scene.
+3. TEMPLATE: [CHAR]+[ACTION]+[PROP]+[LIGHT]+[CAMERA]; 9:16, 24fps, Pixar-style 3D, soft warm light, slow push-in.
+4. SOUND LOCK: one voice per character; Milo's warm meow only; rain -18dB, soft piano -12dB, meow -6dB.
+5. QUALITY LOCK: one style, smooth motion, zero flicker; check frame by frame.
+6. SCENES (4s each): S1 Milo in blue scarf walks alone in drizzle, unlit paper lantern in paw, closed umbrella under arm. S2 Milo in blue scarf lifts lantern, warm gold light, rain turns to sparkle, umbrella opens above. S3 Milo in blue scarf shares lantern light with friends under one big umbrella.
+7. REPEAT steps 2-5 per scene; total 12s; never change a lock mid-video.
+8. EXPORT 9:16, 24fps, 12s. Lock breaks? Re-seed 4177, re-attach ref, re-render.

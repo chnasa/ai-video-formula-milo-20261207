@@ -1,0 +1,10 @@
+FORMULA=CHAR+ACTION+PROP+LIGHT+CAMERA
+CHAR=Milo,small orange tabby,big green eyes,blue knitted scarf
+SEED=4177 FIXED; REF=image per scene; STYLE=Pixar-style 3D; SIZE=9:16; FPS=24; LIGHT=soft warm; CAMERA=slow push-in; MOTION=smooth,no flicker
+VOICE=Milo warm meow only,one voice per character
+AUDIO=rain -18dB,piano -12dB,meow -6dB; MUSIC=soft piano; SFX=named rain+meow
+S1(4s):Milo in blue scarf walks alone in drizzle,unlit paper lantern in paw,closed umbrella under arm
+S2(4s):Milo in blue scarf lifts lantern,warm gold light,rain turns sparkle,umbrella opens above
+S3(4s):Milo in blue scarf shares lantern light with friends under one big umbrella,rain soft,piano warm
+QC=frame-by-frame; repeat TEMPLATE+LOCKS per scene; total 12s; change nothing locked.
+WORKFLOW=sheet,ref,img2vid,mix,QC; DRIFT=reseed 4177+ref and re-render; EXPORT=9:16 24fps 12s; REPEAT locks per scene,never improvise a locked value; lantern glow warms each scene; scarf stays blue; umbrella stays one big umbrella in S3.

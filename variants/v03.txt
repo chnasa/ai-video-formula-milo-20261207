@@ -1,0 +1,7 @@
+PROMPT TEMPLATE (copy, fill, repeat per scene): "[Milo, small orange tabby, big green eyes, blue knitted scarf] + [action] + [paper lantern] + [umbrella] + Pixar-style 3D, 9:16, 24fps, soft warm light, seed 4177, slow push-in, smooth motion."
+WORKFLOW: character sheet, reference image per scene, image-to-video, sound mix, frame QC.
+CHARACTER LOCK: same sheet, fixed seed 4177, ref image in every scene — Milo never changes.
+SOUND LOCK: one voice per character; Milo's warm meow only; soft piano -12dB, rain -18dB, meow -6dB.
+QUALITY LOCK: one style, 9:16, 24fps, no flicker, gentle motion.
+SCENES (4s each): S1 Milo in blue scarf walks alone in drizzle, unlit paper lantern in paw, closed umbrella under arm. S2 Milo in blue scarf lifts lantern, warm gold glow, rain turns to sparkle, umbrella opens above. S3 Milo in blue scarf shares lantern light with friends under one big umbrella, rain soft, piano warm.
+REPEAT per scene, swapping only action; drift? Re-seed 4177, re-attach ref.

@@ -1,0 +1,6 @@
+CHARACTER LOCK: Milo, small orange tabby, big green eyes, blue knitted scarf; one character sheet, fixed seed 4177, reference image in every scene — Milo never changes.
+SOUND LOCK: one voice per character; Milo's warm meow only; named SFX rain + meow; music soft piano; levels rain -18dB, piano -12dB, meow -6dB.
+QUALITY LOCK: 9:16, 24fps, Pixar-style 3D, soft warm light, one style, slow push-in, smooth motion, zero flicker, frame-by-frame QC.
+TEMPLATE: [CHAR]+[ACTION]+[PROP]+[LIGHT]+[CAMERA]. WORKFLOW: sheet, ref image, image-to-video, sound mix, QC.
+SCENES (4s each, 12s total): S1 Milo in blue scarf walks alone in drizzle, unlit paper lantern in paw, closed umbrella under arm. S2 Milo in blue scarf lifts lantern, warm gold light, rain turns to sparkle, umbrella opens above. S3 Milo in blue scarf shares lantern light with friends under one big umbrella, rain soft, piano warm.
+Drift? Re-seed 4177, re-attach ref, re-render that scene only. Lantern glow warms every scene.

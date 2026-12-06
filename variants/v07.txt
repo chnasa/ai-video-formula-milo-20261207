@@ -1,0 +1,6 @@
+BEST AI VIDEO FORMULA — LOCK CHARACTER, SOUND & QUALITY. Template: [CHAR]+[ACTION]+[PROP]+[LIGHT]+[CAMERA]; 9:16, 24fps, Pixar-style 3D, soft warm light, seed 4177 fixed, slow push-in, smooth motion, zero flicker.
+CHARACTER LOCK: Milo is a small orange tabby with big green eyes and a blue knitted scarf; use the same character sheet, the same seed 4177, and a reference image in every scene.
+SOUND LOCK: one voice per character; Milo speaks only in a warm meow; rain at -18dB, soft piano at -12dB, meow at -6dB.
+SCENE 1 (4s): Milo in his blue knitted scarf walks alone through drizzle, holding an unlit paper lantern in one paw and a closed umbrella tucked under his arm.
+SCENE 2 (4s): Milo in his blue knitted scarf lifts the paper lantern, warm gold light spills out, rain turns to sparkle, and his umbrella opens above him.
+SCENE 3 (4s): Milo in his blue knitted scarf shares the paper lantern's light with friends gathered under one big umbrella as soft rain and warm piano close the film.
